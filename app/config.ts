@@ -10,6 +10,6 @@ export const metaData = {
 export const socialLinks = {
   twitter: "https://x.com/techlism1",
   github: "https://github.com/techlism",
-  linkedin: "https://www.linkedin.com/in/kundan-kumar-a54461202/",
-  blog: "https://blog.techlism.in"
+  // linkedin: "https://www.linkedin.com/in/kundan-kumar-a54461202/",
+  // blog: "https://blog.techlism.in"
 };

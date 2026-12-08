@@ -24,8 +24,8 @@ function SocialLinks() {
     <div className="flex text-lg gap-4 transition-opacity duration-300 hover:opacity-90">
       <SocialLink href={socialLinks.twitter} icon={FaXTwitter} />
       <SocialLink href={socialLinks.github} icon={FaGithub} size={19} />
-      <SocialLink href={socialLinks.linkedin} icon={FaLinkedinIn} size={19} />
-      <SocialLink href={socialLinks.blog} icon={FaHashnode} size={19} />
+      {/* <SocialLink href={socialLinks.linkedin} icon={FaLinkedinIn} size={19} />
+      <SocialLink href={socialLinks.blog} icon={FaHashnode} size={19} /> */}
     </div>
   );
 }
