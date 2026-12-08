@@ -6,7 +6,7 @@ const BaseUrl = metaData.baseUrl.endsWith("/")
   : `${metaData.baseUrl}/`;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const routes = ["", "projects", "photos"].map((route) => ({
+  const routes = ["", "projects", "skills", "apps/neatsms", "apps/neatsms/privacy"].map((route) => ({
     url: `${BaseUrl}${route}`,
     lastModified: new Date().toISOString().split("T")[0],
   }));

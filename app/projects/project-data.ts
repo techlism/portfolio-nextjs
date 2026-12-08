@@ -9,6 +9,13 @@ export interface ProjectData {
 
 export const projects: ProjectData[] = [
   {
+    title: "NeatSMS",
+    description: "NeatSMS is a private SMS app for Android that sorts text messages into Personal, Transactions, Codes (OTP), Updates and Promotions, puts verification codes on top, turns bank alerts into a monthly spending summary and keeps spam out of the way. Sorting runs on the phone with a small on-device model; messages never leave the device. Built with Kotlin and Jetpack Compose, with its own design system.",
+    deployed: "/apps/neatsms",
+    tags: ["Kotlin", "Jetpack Compose", "Android", "On-device ML"],
+    year: "2026"
+  },
+  {
     title: "TrackJobs",
     description: "TrackJobs is a job tracking app alongside a Google Chrome Extension that allows users to keep track of their job applications and assist in auto filling. It provides a personalized dashboard to manage job applications, interviews, and offers. TrackJobs is built with Next.js, Tailwind, SQLite and TypeScript (Of course). Now it also supports Resume Building and Optimization.",
     deployed: "https://trackjobs.co",
